@@ -1,5 +1,3 @@
-# Calendario Allenamenti Apnea Team
-
 ## Per gli atleti
 Per far si che il calendario funzioni, assicurati di avermi mandato una tua email e che sia già associata a un account Google.
 ### Come accedere al calendario
