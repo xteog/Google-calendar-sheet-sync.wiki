@@ -8,14 +8,13 @@ Oppure da cellulare scaricando Google Calendar da [Play Store](https://play.goog
 
 Se ho già attivato il calendario dovrebbe apparirti un calendario di nome "Calendario Allenamenti Apnea Team" da dove saranno visibili gli allenamenti.
 
-![Screenshot 2024-02-19 004541](https://github.com/xteog/Google-calendar-sheet-sync/assets/72068040/c5e143a2-5acd-48ff-9834-3f00a0356dbe)
+![Screenshot 2024-02-19 004535](https://github.com/xteog/Google-calendar-sheet-sync/assets/72068040/ca59dc5c-6ccf-49ea-a320-2f6b6a5c6c4c)
 ![calendario_mobile](https://github.com/xteog/Google-calendar-sheet-sync/assets/72068040/f5cc1548-5ce0-4fcb-83c1-0abea9e096e3)
 
 ### Come usarlo
 Apri l'applicazione o collegati al sito e seleziona uno degli allenamenti:
 
-
-![Screenshot 2024-02-19 004535](https://github.com/xteog/Google-calendar-sheet-sync/assets/72068040/ca59dc5c-6ccf-49ea-a320-2f6b6a5c6c4c)
+![Screenshot 2024-02-19 004541](https://github.com/xteog/Google-calendar-sheet-sync/assets/72068040/c5e143a2-5acd-48ff-9834-3f00a0356dbe)
 ![evento_mobile](https://github.com/xteog/Google-calendar-sheet-sync/assets/72068040/bf6530ae-1e64-4853-8bc5-11f34f284b9e)
 
 Prima dell'allenamento ricordati di indicare la tua presenza selezionando `Sì` o `No` rispettivamente se ci sarai o no all'allenamento. `Forse` non è un'opzione, se lo usi verrà contato come `No`. Almeno per i lunedì è preferibile rispondere almeno entro un'ora. \
