@@ -1,5 +1,5 @@
 ## Per gli atleti
-Per far si che il calendario funzioni, assicurati di avermi mandato una tua email e che sia già associata a un account Google.
+Per far sì che il calendario funzioni, assicurati di avermi mandato una tua email e che sia già associata a un account Google.
 ### Come accedere al calendario
 Puoi accedere al calendario collegandoti da pc al link [Google Calendar](https://calendar.google.com/calendar/u/0/r?hl=it) e accedendo con l'email che mi hai mandato. \
 Oppure da cellulare scaricando Google Calendar da [Play Store](https://play.google.com/store/apps/details?id=com.google.android.calendar)/[App Store](https://apps.apple.com/it/app/google-calendar-organizzati/id909319292). Una volta installata l'applicazione aprila e accedi con la stessa email che mi hai mandato.
